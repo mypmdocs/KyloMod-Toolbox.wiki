@@ -1,3 +1,5 @@
+(Might be wrong)
+
 <img width="366" height="117" alt="scratchblocks (92)" src="https://github.com/user-attachments/assets/dbccf276-4d4d-4c89-9d33-8b8af131530d" /> - Logs the value to the console.
 
 <img width="222" height="85" alt="scratchblocks (93)" src="https://github.com/user-attachments/assets/f6b771e5-1407-400f-ae62-f89ec508bf1a" /> - Returns the value.
